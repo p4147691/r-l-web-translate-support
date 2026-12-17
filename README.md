@@ -17,3 +17,7 @@ Read the [Privacy Policy](PRIVACY_POLICY.md).
 ## Project scope
 
 This repository intentionally contains no extension source code, Chrome profiles, translation models, logs, credentials, or user data.
+
+## Optional support
+
+The extension is free. If you'd like to support its developer, you can make a [one-time contribution on Buy Me a Coffee](https://buymeacoffee.com/weatherstatuswidget). That page is titled **Weather Status Widget** and belongs to the same developer. Contributions do not unlock features.
